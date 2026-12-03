@@ -100,23 +100,151 @@
 
 
 
-let p = document.querySelector(".para")
-console.log(p)
+// let p = document.querySelector(".para")
+// console.log(p)
 
-// attributes
+// // a. attributes
 
-let data = p.attributes
-console.log(data,typeof data , data.length)
+// let data = p.attributes
+// console.log(data,typeof data , data.length)
 
-// getAttribute
+// // b. getAttribute
 
-data = p.getAttribute("class")
+// data = p.getAttribute("class")
 
-console.log(data,typeof data, data.length)
+// console.log(data,typeof data, data.length)
 
-// setAttribute
+// // c. setAttribute
 
-p.setAttribute("id","new-id-from-js")
+// p.setAttribute("id","new-id-from-js")
 
-console.log(p.getAttribute("id"))
-console.log(p.attributes)
+// console.log(p.getAttribute("id"))
+// console.log(p.attributes)
+
+
+// let li = document.querySelectorAll(".li")
+
+// // console.log(li)
+
+// let arr = Array.from(li)
+
+// console.log(arr)
+
+
+// for (let i = 0; i < arr.length ; i++){
+//     console.log(i,arr[i])
+// }
+
+// for (let i of arr){
+    
+//     if (i.getAttribute("class")=="li li3"){
+//         console.log(i)
+//     }
+// }
+
+
+
+// 2.3 parent nodes
+
+// let a = document.querySelector("#link1")
+// console.log(a)
+
+// a. parentNode
+
+// let temp;
+
+// temp = a.parentNode
+
+// temp.style.color="red"
+
+// console.log(temp)
+// console.log(temp.parentNode)
+
+// b. parenElement
+
+// temp = a.parentElement
+
+// console.log(temp)
+// console.log(temp.parentElement.parentElement)
+
+// 2.4 child nodes
+
+
+// let div = document.querySelector("#div1")
+// console.log(div)
+
+// // a. child Nodes
+
+// let temp;
+// temp = div.childNodes
+// console.log(temp)
+
+// // b. children
+
+// temp = div.children
+// console.log(temp)
+
+// 2.5 siblings
+
+// let para1 = document.querySelector("#para1")
+// console.log(para1)
+
+// let temp;
+
+// // a. nextElementSibling
+
+// temp = para1.nextElementSibling
+// console.log(temp)
+// console.log(temp.nextElementSibling.textContent)
+
+// // b. nextSibling
+
+// temp = para1.nextSibling
+// console.log(temp)
+
+// previousElementSibling , previousSibling
+
+
+// 3. classList
+
+// let p = document.querySelector("#para1")
+// console.log(p)
+
+// console.log(p.classList)
+
+// p.classList.add("new-class-from-js")
+
+// console.log(p.classList)
+
+// p.classList.remove("para")
+// console.log(p.classList)
+
+
+// let a = p.classList.contains("para")
+// console.log(p.classList)
+// console.log(a)
+
+
+// toggle - 
+
+
+// 4. creating elements
+
+
+
+let label = document.createElement("label")
+console.log(label)
+
+label.textContent="new text from js"
+
+label.setAttribute("id","id1 new-id")
+label.classList.add("class1")
+label.classList.add("new-class")
+
+console.log(label)
+
+
+let li = document.querySelector("#div1")
+console.log(li)
+
+li.appendChild(label)
