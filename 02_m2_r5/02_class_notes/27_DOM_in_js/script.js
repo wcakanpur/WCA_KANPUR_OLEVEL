@@ -232,19 +232,92 @@
 
 
 
-let label = document.createElement("label")
-console.log(label)
+// let label = document.createElement("label")
+// console.log(label)
 
-label.textContent="new text from js"
+// label.textContent="new text from js"
 
-label.setAttribute("id","id1 new-id")
-label.classList.add("class1")
-label.classList.add("new-class")
+// label.setAttribute("id","id1 new-id")
+// label.classList.add("class1")
+// label.classList.add("new-class")
 
-console.log(label)
+// console.log(label)
 
 
-let li = document.querySelector("#div1")
-console.log(li)
+// let li = document.querySelector("#div1")
+// console.log(li)
 
-li.appendChild(label)
+// li.appendChild(label)
+
+
+
+
+
+
+
+
+// let ul = document.querySelector("#ul1")
+
+// let ask = Number(prompt("enter a number : "))
+
+// for(let i = 1;i<=ask;i++){
+//     let li = document.createElement("li")
+//     li.setAttribute("id","li-tag")
+//     li.classList.add("li-item")
+//     li.innerText=`${i} : list data from js`
+
+//     ul.appendChild(li)
+// }
+
+
+
+let section = document.querySelector("#section1")
+
+for(let i = 1;i<=50;i++){
+
+    section.innerHTML+=`
+      <div class="box" id="box1">
+            <h1>heading ${i} from js</h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sunt saepe veritatis enim, magnam ex adipisci ipsum provident. Ex vitae officia reiciendis at ab natus doloremque et obcaecati.
+            </p>
+            <a href="">click button</a>
+    </div>`
+}
+
+
+// let ul = document.querySelector("#ul1")
+// console.log(ul)
+
+// for(let i =1 ;i<=10;i++){
+
+// ul.innerHTML+=`<li> ${i} : li from javascript </li>`
+// }
+
+
+
+
+// for(let i = 1;i<=400;i++){
+
+
+// let div = document.createElement("div")
+
+// let h1 = document.createElement("h1")
+// h1.innerText=`heading ${i} from js`
+
+// let p = document.createElement("p")
+// p.innerText="Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sunt saepe veritatis enim, magnam ex adipisci ipsum provident. Ex vitae officia reiciendis at ab natus doloremque et obcaecati."
+
+// let a = document.createElement("a")
+// a.innerText="click btn"
+
+// div.appendChild(h1)
+// div.appendChild(p)
+// div.appendChild(a)
+// console.log(div)
+// div.classList.add("box")
+
+// section.appendChild(div)
+// }
+
+

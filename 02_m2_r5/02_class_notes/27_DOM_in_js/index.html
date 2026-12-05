@@ -21,6 +21,23 @@
             color: white;
             padding: 10px;
         }
+
+        #section1{
+            border: 1px solid black;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            padding: 2px;
+
+            .box{
+                background-color: magenta;
+                color: white;
+                width: 200px;
+                padding: 8px;
+                border-radius: 1px;
+
+            }
+        }
     </style>
 </head>
 <body>
@@ -45,19 +62,24 @@
     
     </div>
 
-    <ul>
+    <ul id="ul1">
         <li class="li li1">li 1</li>
-        <li class="li li2">li 2</li>
-        <li class="li li3">li 3</li>
-        <li class="li li4">li 4</li>
-        <li class="li li5">li 5</li>
-        <li class="li li6">li 6</li>
-        <li class="li li7">li 7</li>
-        <li class="li li8">li 8</li>
-        <li class="li li9">li 9</li>
-        <li class="li li10">li 10</li>
+        <li class="li li1">li 1</li>
+        <li class="li li1">li 1</li>
+
     </ul>
 
+    <section id="section1" class="section">
+
+
+        <div class="box" id="box1">
+            <h1>heading</h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sunt saepe veritatis enim, magnam ex adipisci ipsum provident. Ex vitae officia reiciendis at ab natus doloremque et obcaecati.
+            </p>
+            <a href="">click button</a>
+        </div>
+    </section>
 
 <script src="./script.js"></script>
 
