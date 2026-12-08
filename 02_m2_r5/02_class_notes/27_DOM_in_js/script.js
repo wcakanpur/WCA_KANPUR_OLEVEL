@@ -271,19 +271,19 @@
 
 
 
-let section = document.querySelector("#section1")
+// let section = document.querySelector("#section1")
 
-for(let i = 1;i<=50;i++){
+// for(let i = 1;i<=50;i++){
 
-    section.innerHTML+=`
-      <div class="box" id="box1">
-            <h1>heading ${i} from js</h1>
-            <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sunt saepe veritatis enim, magnam ex adipisci ipsum provident. Ex vitae officia reiciendis at ab natus doloremque et obcaecati.
-            </p>
-            <a href="">click button</a>
-    </div>`
-}
+//     section.innerHTML+=`
+//       <div class="box" id="box1">
+//             <h1>heading ${i} from js</h1>
+//             <p>
+//                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sunt saepe veritatis enim, magnam ex adipisci ipsum provident. Ex vitae officia reiciendis at ab natus doloremque et obcaecati.
+//             </p>
+//             <a href="">click button</a>
+//     </div>`
+// }
 
 
 // let ul = document.querySelector("#ul1")
@@ -319,5 +319,49 @@ for(let i = 1;i<=50;i++){
 
 // section.appendChild(div)
 // }
+
+
+// 5. ways to insert elements
+
+
+// let parent = document.querySelector("#main1")
+// console.log(parent)
+
+// let ele = document.createElement("div")
+// ele.innerText="div tag from js"
+// console.log(ele)
+
+
+// parent.appendChild(ele)
+
+// 1. insertBefore
+
+// console.log(parent.children[2])
+
+// parent.insertBefore(ele,parent.children[2])
+
+// 2. prepend
+
+// parent.prepend(ele)
+
+
+// 3. insertAdjacent -  Element,HTMl,Text
+// ele = "<span> this is span tag from js </span>"
+// parent.insertAdjacentHTML("afterend",ele)
+
+
+// 4. replaceWith 
+
+// let ch = document.querySelector("#h1")
+// ch.replaceWith(ele)
+
+// parent.children[0].replaceWith(ele)
+
+// 5. remove
+// parent.removeChild(parent.children[0])
+
+
+
+
 
 

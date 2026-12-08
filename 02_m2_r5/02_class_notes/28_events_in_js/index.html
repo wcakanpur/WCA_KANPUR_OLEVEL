@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>events in js </title>
+    
+    <style>
+        body{
+            background-color: #111111a9;
+            color: white;
+        }
+        section{
+            background-color: #110111;
+            display: flex;
+            flex-wrap: wrap;
+            padding: 8px;
+            gap: 6px;
+            border-radius: 4px;
+            border: 2px solid #dddd;
+        }
+
+        .box{
+            width: 120px;
+            height: 120px;
+            background-color: #ff00fff3;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            border-radius: 4px;
+            border: 2px solid white;
+
+        }
+    </style>
+</head>
+<body>
+    
+    <h1 id="h1">Events In JS</h1>
+
+    <section id="section1" class="section">
+        <div class="box box1">box : 1</div>
+        <div class="box box2" onclick="fun1()">box : 2</div>
+        <div class="box box3">box : 3</div>
+        <div class="box box4">box : 4</div>
+        <div class="box box5">box : 5</div>
+    </section>
+
+    <button onclick="fun1()"> click me</button>
+    <script src="./script.js"></script>
+ 
+</body>
+</html>
