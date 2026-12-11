@@ -6,9 +6,121 @@
     <title>01 Task</title>
     <style>
 
+        body{
+            background-color: #222;
+            color: #ddd;
+        }
+
+        h1{
+            text-align: center;
+        }
+
+        .section{
+            border: 2px solid #ddd;
+            min-height: 80dvh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+
+            margin: 50px 0;
+
+            .box{
+                /* border: 1px solid #ddd; */
+                min-width: 320px;
+                display: flex;
+                justify-content: space-between;
+            }
+
+            #box2,#box3{
+                display: flex;
+                justify-content: center;
+            }
+
+        }
+        
+        .img{
+            width: 250px;
+            height: 250px;
+            object-fit: contain;
+            object-position: center;
+            border: 1px solid #ddd;
+            border-radius: 50%;
+            
+        }
+
     </style>
 </head>
 <body>
+    <h1>01 Javascript Task </h1>
+
+
+
+
+    <section id="section1" class="section">
+
+        <img src="../data/Demo Image.jpg" alt="image" class="img" id="img1">
+
+    </section>
+
+
+
+
+
+
+
+    <section id="section2" class="section">
+
+        <img src="../data/Demo Image.jpg" alt="image" class="img" id="img2">
+
+        <div class="box" id="box1">
+            <button class="btn" id="btn1">show</button>
+            <button class="btn" id="btn2">hide</button>
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <section id="section3" class="section">
+
+        <img src="../data/Demo Image.jpg" alt="image" class="img" id="img3">
+
+        <div class="box" id="box2">
+            <button class="btn" id="btn1">show</button>
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+    <section id="section4" class="section">
+        <h2>Image Displaying</h2>
+
+        <img src="../data/Demo Image.jpg" alt="image" class="img" id="img4">
+
+        <div class="box" id="box3">
+            <button class="btn" id="btn1">show</button>
+        </div>
+
+    </section>
+    
+
+
+
+
+
+
     
     <script src="./script.js"></script>
 </body>
