@@ -83,3 +83,32 @@ console.log("Events In JS")
 // }
 
 
+
+let section=document.querySelector("#section1")
+
+let ele=section.children
+
+let ele_array = Array.from(ele)
+console.log(ele_array)
+
+// function fun1(x){
+//     x.style.color="black"
+// }
+
+
+// for(let i of ele_array){
+//     console.log("i:",i)
+
+//     fun1(i)
+// }
+
+
+ele_array.forEach(function (x){
+    console.log("x:",x)
+    x.style.color="red"
+})
+
+
+
+
+// console.log(ele_array[2])
