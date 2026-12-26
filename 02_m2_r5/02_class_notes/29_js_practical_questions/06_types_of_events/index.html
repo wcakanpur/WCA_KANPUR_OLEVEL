@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Events Demo</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px;
+            background: #121212;
+            color: #e5e5e5;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            color: #60a5fa;
+        }
+
+        p {
+            text-align: center;
+            color: #aaa;
+        }
+
+        table {
+            width: 100%;
+            max-width: 1000px;
+            margin: 25px auto;
+            border-collapse: collapse;
+            background: #1e1e1e;
+        }
+
+        th, td {
+            border: 1px solid #383838;
+            padding: 15px;
+            text-align: left;
+        }
+
+        th {
+            background: #292929;
+            color: #60a5fa;
+        }
+
+        td:first-child {
+            width: 25%;
+            color: #fbbf24;
+            font-weight: bold;
+        }
+
+        button, input {
+            padding: 9px 12px;
+            border: 1px solid #555;
+            border-radius: 5px;
+            background: #292929;
+            color: white;
+            font-size: 14px;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #3b82f6;
+        }
+
+        input:focus {
+            outline: 2px solid #3b82f6;
+        }
+
+        .demo-box {
+            display: inline-block;
+            padding: 15px;
+            margin: 5px 0;
+            background: #333;
+            border: 1px solid #555;
+            border-radius: 5px;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .output {
+            display: block;
+            margin-top: 10px;
+            color: #4ade80;
+            min-height: 20px;
+        }
+
+        form {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            th, td {
+                padding: 10px;
+            }
+
+            td:first-child {
+                width: 30%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>JavaScript Events</h1>
+    <p>Interact with the examples to understand different JavaScript events.</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Event Name</th>
+                <th>Live Working Example</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <!-- Mouse Events -->
+
+            <tr>
+                <td>click</td>
+                <td>
+                    <button id="clickBtn">Click Me</button>
+                    <span class="output" id="clickOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>dblclick</td>
+                <td>
+                    <button id="doubleBtn">Double Click Me</button>
+                    <span class="output" id="doubleOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>mousedown</td>
+                <td>
+                    <button id="downBtn">Press and Hold</button>
+                    <span class="output" id="downOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>mouseup</td>
+                <td>
+                    <button id="upBtn">Press and Release</button>
+                    <span class="output" id="upOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>mouseover</td>
+                <td>
+                    <div class="demo-box" id="overBox">
+                        Move mouse over me
+                    </div>
+                    <span class="output" id="overOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>mouseout</td>
+                <td>
+                    <div class="demo-box" id="outBox">
+                        Move mouse away from me
+                    </div>
+                    <span class="output" id="outOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>mousemove</td>
+                <td>
+                    <div class="demo-box" id="moveBox">
+                        Move your mouse inside this box
+                    </div>
+                    <span class="output" id="moveOutput"></span>
+                </td>
+            </tr>
+
+            <!-- Keyboard Events -->
+
+            <tr>
+                <td>keydown</td>
+                <td>
+                    <input type="text" id="keyDownInput"
+                           placeholder="Press any key">
+                    <span class="output" id="keyDownOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>keyup</td>
+                <td>
+                    <input type="text" id="keyUpInput"
+                           placeholder="Type and release a key">
+                    <span class="output" id="keyUpOutput"></span>
+                </td>
+            </tr>
+
+            <!-- Form and Input Events -->
+
+            <tr>
+                <td>input</td>
+                <td>
+                    <input type="text" id="inputDemo"
+                           placeholder="Type something">
+                    <span class="output" id="inputOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>change</td>
+                <td>
+                    <select id="changeDemo">
+                        <option value="">Select a course</option>
+                        <option value="O Level">O Level</option>
+                        <option value="CCC">CCC</option>
+                        <option value="Tally">Tally</option>
+                    </select>
+                    <span class="output" id="changeOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>focus</td>
+                <td>
+                    <input type="text" id="focusDemo"
+                           placeholder="Click inside this input">
+                    <span class="output" id="focusOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>blur</td>
+                <td>
+                    <input type="text" id="blurDemo"
+                           placeholder="Click here, then click outside">
+                    <span class="output" id="blurOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>submit</td>
+                <td>
+                    <form id="submitDemo">
+                        <input type="text" id="nameInput"
+                               placeholder="Enter your name" required>
+                        <button type="submit">Submit</button>
+                    </form>
+                    <span class="output" id="submitOutput"></span>
+                </td>
+            </tr>
+
+            <!-- Clipboard Events -->
+
+            <tr>
+                <td>copy</td>
+                <td>
+                    <input type="text" id="copyDemo"
+                           value="Copy this text">
+                    <span class="output" id="copyOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>cut</td>
+                <td>
+                    <input type="text" id="cutDemo"
+                           value="Cut this text">
+                    <span class="output" id="cutOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>paste</td>
+                <td>
+                    <input type="text" id="pasteDemo"
+                           placeholder="Paste something here">
+                    <span class="output" id="pasteOutput"></span>
+                </td>
+            </tr>
+
+            <!-- Other Events -->
+
+            <tr>
+                <td>contextmenu</td>
+                <td>
+                    <div class="demo-box" id="contextBox">
+                        Right-click on me
+                    </div>
+                    <span class="output" id="contextOutput"></span>
+                </td>
+            </tr>
+
+            <tr>
+                <td>select</td>
+                <td>
+                    <input type="text" id="selectDemo"
+                           value="Select some text here">
+                    <span class="output" id="selectOutput"></span>
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
